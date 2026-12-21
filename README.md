@@ -3,7 +3,7 @@
 <img
   src="https://raw.githubusercontent.com/AliSabet1380/AliSabet1380/main/Main_banner.jpg"
   alt=""
-  width="620"
+  width="100%"
 />
 
 # Ali Sabet
@@ -68,6 +68,14 @@ I design and ship complete web products — from App Router UIs to NestJS APIs, 
 
 <div align="center">
 <img
+  src="https://raw.githubusercontent.com/AliSabet1380/AliSabet1380/main/stack-banner.jpg"
+  alt="Tech stack"
+  width="100%"
+/>
+
+<br />
+
+<img
   src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nestjs,nodejs,express,prisma,postgres,redis,mongodb,mysql,tailwind,docker,nginx,git,githubactions,jest,redux,vite&perline=10"
   alt="Tech stack"
 />
@@ -123,22 +131,22 @@ I design and ship complete web products — from App Router UIs to NestJS APIs, 
 <div align="center">
 
 <img
-  height="128"
-  src="https://github-readme-stats.vercel.app/api?username=AliSabet1380&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=3DB6B1&icon_color=1581BF&text_color=C9D1D9"
+  height="170"
+  src="https://github-readme-stats.vercel.app/api?username=AliSabet1380&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3DB6B1&icon_color=1581BF&text_color=C9D1D9"
   alt="GitHub stats"
 />
 <img
-  height="128"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliSabet1380&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&title_color=3DB6B1&text_color=C9D1D9"
+  height="170"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliSabet1380&layout=compact&hide_border=true&bg_color=0D1117&title_color=3DB6B1&text_color=C9D1D9"
   alt="Top languages"
 />
 
 <br />
 
 <img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=AliSabet1380&hide_border=true&background=00000000&ring=1581BF&fire=3DB6B1&currStreakLabel=3DB6B1"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=AliSabet1380&hide_border=true&background=0D1117&ring=1581BF&fire=3DB6B1&currStreakLabel=3DB6B1&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"
   alt="GitHub streak"
-  width="440"
+  width="100%"
 />
 
 </div>
@@ -153,7 +161,7 @@ I design and ship complete web products — from App Router UIs to NestJS APIs, 
   <img
     src="https://raw.githubusercontent.com/AliSabet1380/AliSabet1380/main/banner-connect.jpg"
     alt="Connect"
-    width="440"
+    width="100%"
   />
 </a>
 
