@@ -4,7 +4,7 @@
 
 I'm **Ali Sabet**, a **Fullstack Web Developer** based in Shiraz. I build modern, scalable web products with TypeScript across the frontend, backend, realtime layer, and deploy pipeline.
 
-**3+ years of experience** shipping production apps with Next.js, NestJS, PostgreSQL, and Socket.IO.
+**5+ years of experience** shipping production apps with Next.js, NestJS, PostgreSQL, and Socket.IO.
 
 <p>
   <a href="https://protfolio-nu-sandy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1581BF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
