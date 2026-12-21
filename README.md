@@ -30,7 +30,7 @@ What I like building:
 
 ## Tech Stack
 
-[![Stack](https://raw.githubusercontent.com/AliSabet1380/AliSabet1380/main/banner-1.jpg)](https://github.com/AliSabet1380)
+[![Stack](https://raw.githubusercontent.com/AliSabet1380/AliSabet1380/main/stack-banner.jpg)](https://github.com/AliSabet1380)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nestjs,nodejs,express,prisma,postgres,redis,mongodb,mysql,tailwind,docker,nginx,git,githubactions,jest,redux,vite&perline=10" alt="Tech stack icons" />
